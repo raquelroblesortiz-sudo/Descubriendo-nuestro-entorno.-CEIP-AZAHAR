@@ -1,0 +1,1255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605062300578R2GKB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026050623005744N00V</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>“Descubriendo nuestro entorno natural”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>“Descubriendo nuestro entorno natural” es una situación de aprendizaje diseñada para el alumnado del tercer ciclo de Educación Primaria, orientada al desarrollo de competencias clave a través de la investigación del entorno natural cercano.
+
+A lo largo de este proyecto, el alumnado analiza espacios naturales del municipio, identifica problemáticas medioambientales reales y propone soluciones sostenibles mediante metodologías activas, aprendizaje cooperativo y el uso responsable de herramientas digitales.
+
+El recurso integra actividades de investigación, curación de contenidos, protección de datos y ciudadanía digital, creación de productos multimedia, evaluación competencial y trabajo colaborativo, incorporando medidas de atención a la diversidad y principios del Diseño Universal para el Aprendizaje (DUA).
+
+El producto final consiste en la elaboración de una presentación digital interactiva en la que el alumnado comunica los resultados de su investigación y sus propuestas de mejora del entorno.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778098881095</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moui5xd6-1qeu255uo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xd6-1qeu255uo</odePageId>
+      <odeBlockId>block-1777972123685-76qi2y6rs</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xd6-1qeu255uo</odePageId>
+          <odeBlockId>block-1777972123685-76qi2y6rs</odeBlockId>
+          <odeIdeviceId>idevice-1777972123679-7dqguykky</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Descubriendo nuestro entorno natural</strong></p>
+<p>Bienvenidos al proyecto “Descubriendo nuestro entorno natural”, una situación de aprendizaje dirigida al alumnado del tercer ciclo de Educación Primaria (9–12 años) del CEIP Azahar, ubicado en Fuengirola.</p>
+<p>Este proyecto nace del interés por conocer, analizar y cuidar el entorno natural más cercano, prestando especial atención a los espacios verdes, zonas urbanas y áreas costeras del municipio.</p>
+<p>Durante tres semanas, el alumnado investigará un problema real relacionado con el medio ambiente local, desarrollando competencias digitales, lingüísticas, sociales y ambientales mediante metodologías activas y cooperativas.</p>
+<p><strong>Centro de interés</strong><br /></p>
+<p>“El medio natural y sus recursos”<br /></p>
+<p>Trabajaremos sobre:<br /></p>
+<p>- El análisis del entorno cercano.<br />- La identificación de espacios naturales locales.<br />- La detección de problemas medioambientales.<br />- La propuesta de soluciones reales y sostenibles.<br /></p>
+<p><strong>Materias implicadas</strong></p>
+<p>- Ciencias de la Naturaleza<br />- Ciencias Sociales<br />- Lengua Castellana<br />- Competencia digital<br /></p>
+<p><strong>Temporalización</strong></p>
+<p>3 semanas<br />Sesiones de 50–60 minutos.<br /></p>
+<p><strong>Atención a la diversidad</strong></p>
+<p>Esta propuesta ha sido diseñada para un alumnado diverso, incluyendo:<br /></p>
+<p>- Alumnado extranjero con dominio limitado del español<br />- Alumnado con diferentes niveles de competencia digital<br />- Alumnado con distintos ritmos de aprendizaje</p>
+<p><br />Para ello se incorporan apoyos visuales, audios, pictogramas y estructuras cooperativas.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777972123679-7dqguykky","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Descubriendo nuestro entorno natural</strong></p>\n<p>Bienvenidos al proyecto “Descubriendo nuestro entorno natural”, una situación de aprendizaje dirigida al alumnado del tercer ciclo de Educación Primaria (9–12 años) del CEIP Azahar, ubicado en Fuengirola.</p>\n<p>Este proyecto nace del interés por conocer, analizar y cuidar el entorno natural más cercano, prestando especial atención a los espacios verdes, zonas urbanas y áreas costeras del municipio.</p>\n<p>Durante tres semanas, el alumnado investigará un problema real relacionado con el medio ambiente local, desarrollando competencias digitales, lingüísticas, sociales y ambientales mediante metodologías activas y cooperativas.</p>\n<p><strong>Centro de interés</strong><br /></p>\n<p>“El medio natural y sus recursos”<br /></p>\n<p>Trabajaremos sobre:<br /></p>\n<p>- El análisis del entorno cercano.<br />- La identificación de espacios naturales locales.<br />- La detección de problemas medioambientales.<br />- La propuesta de soluciones reales y sostenibles.<br /></p>\n<p><strong>Materias implicadas</strong></p>\n<p>- Ciencias de la Naturaleza<br />- Ciencias Sociales<br />- Lengua Castellana<br />- Competencia digital<br /></p>\n<p><strong>Temporalización</strong></p>\n<p>3 semanas<br />Sesiones de 50–60 minutos.<br /></p>\n<p><strong>Atención a la diversidad</strong></p>\n<p>Esta propuesta ha sido diseñada para un alumnado diverso, incluyendo:<br /></p>\n<p>- Alumnado extranjero con dominio limitado del español<br />- Alumnado con diferentes niveles de competencia digital<br />- Alumnado con distintos ritmos de aprendizaje</p>\n<p><br />Para ello se incorporan apoyos visuales, audios, pictogramas y estructuras cooperativas.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xda-1q7z3llv4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿QUÉ VAMOS A APRENDER?</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xda-1q7z3llv4</odePageId>
+      <odeBlockId>block-1777972300805-8myoy8xvr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xda-1q7z3llv4</odePageId>
+          <odeBlockId>block-1777972300805-8myoy8xvr</odeBlockId>
+          <odeIdeviceId>idevice-1777972300802-8qj917pjr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo del proyecto aprenderemos a:</p>
+<p>- Identificar espacios naturales de nuestro municipio.<br />- Buscar, seleccionar y organizar información digital relevante.<br />- Analizar el impacto humano sobre el medio ambiente.<br />- Trabajar en equipo asumiendo roles cooperativos.<br />- Diseñar contenidos digitales para comunicar información.<br />- Proponer soluciones sostenibles para mejorar nuestro entorno.<br /></p>
+<p><strong>Roles cooperativos</strong><br /></p>
+<p>Cada grupo contará con roles definidos:<br /></p>
+<p>- Coordinador/a<br />- Responsable de comunicación<br />- Técnico/a digital<br />- Responsable de documentación gráfica<br /></p>
+<p>Esto favorece la responsabilidad individual y la interdependencia positiva.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777972300802-8qj917pjr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo del proyecto aprenderemos a:</p>\n<p>- Identificar espacios naturales de nuestro municipio.<br />- Buscar, seleccionar y organizar información digital relevante.<br />- Analizar el impacto humano sobre el medio ambiente.<br />- Trabajar en equipo asumiendo roles cooperativos.<br />- Diseñar contenidos digitales para comunicar información.<br />- Proponer soluciones sostenibles para mejorar nuestro entorno.<br /></p>\n<p><strong>Roles cooperativos</strong><br /></p>\n<p>Cada grupo contará con roles definidos:<br /></p>\n<p>- Coordinador/a<br />- Responsable de comunicación<br />- Técnico/a digital<br />- Responsable de documentación gráfica<br /></p>\n<p>Esto favorece la responsabilidad individual y la interdependencia positiva.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdb-utxl2gdz7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdb-utxl2gdz7</odePageId>
+      <odeBlockId>block-1777972352275-7ft3pqvgw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdb-utxl2gdz7</odePageId>
+          <odeBlockId>block-1777972352275-7ft3pqvgw</odeBlockId>
+          <odeIdeviceId>idevice-1777972352272-7umbjqgr6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Protegemos nuestra identidad digital</strong></p>
+<p>Antes de comenzar el proyecto, es importante conocer cómo utilizar internet y las herramientas digitales de forma segura y responsable.</p>
+<p>Durante esta situación de aprendizaje aprenderemos a:</p>
+<p>- Proteger nuestros datos personales.<br />- Respetar la privacidad de otras personas.<br />- Utilizar imágenes, vídeos y contenidos con licencia adecuada.<br />- Comunicar de forma respetuosa en entornos digitales.<br />- Gestionar nuestra huella digital de forma responsable.<br /></p>
+<p>Consulta la siguiente guía interactiva:<br /><a href="https://www.canva.com/design/DAHEcOz2t2o/z6eRzunBX1liWofpzn_tDA/edit?utm_so=">https://www.canva.com/design/DAHEcOz2t2o/z6eRzunBX1liWofpzn_tDA/edit?utm_so=</a><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777972352272-7umbjqgr6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Protegemos nuestra identidad digital</strong></p>\n<p>Antes de comenzar el proyecto, es importante conocer cómo utilizar internet y las herramientas digitales de forma segura y responsable.</p>\n<p>Durante esta situación de aprendizaje aprenderemos a:</p>\n<p>- Proteger nuestros datos personales.<br />- Respetar la privacidad de otras personas.<br />- Utilizar imágenes, vídeos y contenidos con licencia adecuada.<br />- Comunicar de forma respetuosa en entornos digitales.<br />- Gestionar nuestra huella digital de forma responsable.<br /></p>\n<p>Consulta la siguiente guía interactiva:<br /><a href=\"https://www.canva.com/design/DAHEcOz2t2o/z6eRzunBX1liWofpzn_tDA/edit?utm_so=\">https://www.canva.com/design/DAHEcOz2t2o/z6eRzunBX1liWofpzn_tDA/edit?utm_so=</a><br /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdb-go5rsrl07</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES DEL PROYECTO</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdb-go5rsrl07</odePageId>
+      <odeBlockId>block-1777972468250-ddpsixtqt</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdb-go5rsrl07</odePageId>
+          <odeBlockId>block-1777972468250-ddpsixtqt</odeBlockId>
+          <odeIdeviceId>idevice-1777972468247-d4qlsvdit</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Actividad 1. ¿Qué sabemos de nuestro entorno?</strong></p>
+<p>Comenzaremos activando conocimientos previos mediante la visualización de recursos digitales y una lluvia de ideas colectiva.</p>
+<p><strong>- Criterio de evaluación</strong><br />Identificar elementos del entorno natural y expresar ideas previas de forma oral.<br /><strong></strong></p>
+<p><strong>- Agrupamiento</strong><br />Gran grupo</p>
+<p><strong>- Herramienta</strong><br />Padlet<br /></p>
+<p><strong>- Duración</strong><br />1 sesión</p>
+<p><strong>Actividad 2. Investigamos</strong></p>
+<p>En pequeños grupos investigaremos flora, fauna y características del entorno natural<br />de Fuengirola.<br /></p>
+<p><strong>- Criterio de evaluación</strong><br />Buscar, seleccionar y organizar información relevante utilizando recursos digitales.</p>
+<p><strong>- Herramienta</strong><br />Google Chrome<br /></p>
+<p><strong>- Duración</strong><br />2 sesiones<br /></p>
+<p><strong>Actividad 3. Analizamos problemas ambientales</strong><br /></p>
+<p>Reflexionaremos sobre contaminación, residuos y conservación.<br /></p>
+<p><strong>- Criterio</strong><br />Comprender y explicar el impacto de las acciones humanas en el entorno natural.<br /></p>
+<p><strong>- Herramienta</strong><br />YouTube<br /></p>
+<p><strong>- Duración</strong><br />1 sesión<br /></p>
+<p><strong>Actividad 4. Creamos nuestro producto final</strong><br /></p>
+<p>Diseñaremos una presentación digital interactiva.<br /></p>
+<p><strong>- Criterio</strong><br />Elaborar contenidos digitales sencillos para comunicar información de forma clara.<br /></p>
+<p><strong>- Herramienta</strong><br />Genially o Canva<br /><strong></strong></p>
+<p><strong>- Duración</strong><br />2 sesiones<br /><strong></strong></p>
+<p><strong>Actividad 5. Compartimos</strong><br /></p>
+<p>Presentamos nuestros resultados y reflexionamos sobre lo aprendido.<br /></p>
+<p><strong>- Criterio</strong><br />Expresar ideas de forma clara y participar respetando turnos.<br /></p>
+<p><strong>- Duración</strong><br />1 sesión.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777972468247-d4qlsvdit","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Actividad 1. ¿Qué sabemos de nuestro entorno?</strong></p>\n<p>Comenzaremos activando conocimientos previos mediante la visualización de recursos digitales y una lluvia de ideas colectiva.</p>\n<p><strong>- Criterio de evaluación</strong><br />Identificar elementos del entorno natural y expresar ideas previas de forma oral.<br /><strong></strong></p>\n<p><strong>- Agrupamiento</strong><br />Gran grupo</p>\n<p><strong>- Herramienta</strong><br />Padlet<br /></p>\n<p><strong>- Duración</strong><br />1 sesión</p>\n<p><strong>Actividad 2. Investigamos</strong></p>\n<p>En pequeños grupos investigaremos flora, fauna y características del entorno natural<br />de Fuengirola.<br /></p>\n<p><strong>- Criterio de evaluación</strong><br />Buscar, seleccionar y organizar información relevante utilizando recursos digitales.</p>\n<p><strong>- Herramienta</strong><br />Google Chrome<br /></p>\n<p><strong>- Duración</strong><br />2 sesiones<br /></p>\n<p><strong>Actividad 3. Analizamos problemas ambientales</strong><br /></p>\n<p>Reflexionaremos sobre contaminación, residuos y conservación.<br /></p>\n<p><strong>- Criterio</strong><br />Comprender y explicar el impacto de las acciones humanas en el entorno natural.<br /></p>\n<p><strong>- Herramienta</strong><br />YouTube<br /></p>\n<p><strong>- Duración</strong><br />1 sesión<br /></p>\n<p><strong>Actividad 4. Creamos nuestro producto final</strong><br /></p>\n<p>Diseñaremos una presentación digital interactiva.<br /></p>\n<p><strong>- Criterio</strong><br />Elaborar contenidos digitales sencillos para comunicar información de forma clara.<br /></p>\n<p><strong>- Herramienta</strong><br />Genially o Canva<br /><strong></strong></p>\n<p><strong>- Duración</strong><br />2 sesiones<br /><strong></strong></p>\n<p><strong>Actividad 5. Compartimos</strong><br /></p>\n<p>Presentamos nuestros resultados y reflexionamos sobre lo aprendido.<br /></p>\n<p><strong>- Criterio</strong><br />Expresar ideas de forma clara y participar respetando turnos.<br /></p>\n<p><strong>- Duración</strong><br />1 sesión.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdc-j3h6izdeq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdc-j3h6izdeq</odePageId>
+      <odeBlockId>block-1777972736986-18p0q0tfi</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdc-j3h6izdeq</odePageId>
+          <odeBlockId>block-1777972736986-18p0q0tfi</odeBlockId>
+          <odeIdeviceId>idevice-1777972736983-tcbzrelr7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Relación entre actividades y criterios de evaluación</strong></p>
+<table border="1" style="width: 100.023%; height: 196.8px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; text-align: center; height: 32.8px;"><strong>Actividad</strong></td>
+<td style="width: 24.971%; height: 32.8px; text-align: center;"><strong>Descripción</strong></td>
+<td style="width: 24.971%; height: 32.8px; text-align: center;"><strong>Criterio de evaluación</strong></td>
+<td style="width: 24.971%; height: 32.8px; text-align: center;"><strong>Competencias relacionadas</strong></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; height: 32.8px;"><strong>Actividad 1. ¿Qué sabemos de nuestro entorno?</strong></td>
+<td style="width: 24.971%; height: 32.8px;">Activación de conocimientos previos mediante lluvia de ideas y recursos visuales.</td>
+<td style="width: 24.971%; height: 32.8px;">Identificar elementos del entorno natural y expresar ideas previas de forma oral y respetuosa.</td>
+<td style="width: 24.971%; height: 32.8px;">CCL, CPSAA, CC</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; height: 32.8px;"><strong>Actividad 2. Investigamos</strong></td>
+<td style="width: 24.971%; height: 32.8px;">Búsqueda y selección de información sobre flora, fauna y características del entorno local.</td>
+<td style="width: 24.971%; height: 32.8px;">Buscar, seleccionar y organizar información relevante utilizando recursos digitales de forma segura y eficaz.</td>
+<td style="width: 24.971%; height: 32.8px;">CD, CCL, STEM</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; height: 32.8px;"><strong>Actividad 3. Analizamos problemas ambientales</strong></td>
+<td style="width: 24.971%; height: 32.8px;">Reflexión sobre contaminación, residuos y conservación del entorno.</td>
+<td style="width: 24.971%; height: 32.8px;">Comprender, analizar y explicar el impacto de las acciones humanas en el medio natural.</td>
+<td style="width: 24.971%; height: 32.8px;">STEM, CC, CPSAA</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; height: 32.8px;"><strong>Actividad 4. Creamos nuestro producto final</strong></td>
+<td style="width: 24.971%; height: 32.8px;">Diseño de una presentación multimedia interactiva en Genially o Canva.</td>
+<td style="width: 24.971%; height: 32.8px;">Elaborar contenidos digitales sencillos para comunicar información de forma clara, creativa y adecuada al contexto.</td>
+<td style="width: 24.971%; height: 32.8px;">CD, CCL, CE</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 24.971%; height: 32.8px;"><strong>Actividad 5. Compartimos</strong></td>
+<td style="width: 24.971%; height: 32.8px;">Exposición oral del trabajo realizado y reflexión conjunta.</td>
+<td style="width: 24.971%; height: 32.8px;">Expresar ideas con claridad, argumentar propuestas y participar respetando turnos de palabra.</td>
+<td style="width: 24.971%; height: 32.8px;">CCL, CPSAA, CC</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>CCL: Competencia en comunicación lingüística<br />STEM: Competencia matemática, científica y tecnológica<br />CD: Competencia digital<br />CPSAA: Competencia personal, social y de aprender a aprender<br />CC: Competencia ciudadana<br />CE: Competencia emprendedora</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777972736983-tcbzrelr7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Relación entre actividades y criterios de evaluación</strong></p>\n<table border=\"1\" style=\"width: 100.023%; height: 196.8px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; text-align: center; height: 32.8px;\"><strong>Actividad</strong></td>\n<td style=\"width: 24.971%; height: 32.8px; text-align: center;\"><strong>Descripción</strong></td>\n<td style=\"width: 24.971%; height: 32.8px; text-align: center;\"><strong>Criterio de evaluación</strong></td>\n<td style=\"width: 24.971%; height: 32.8px; text-align: center;\"><strong>Competencias relacionadas</strong></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; height: 32.8px;\"><strong>Actividad 1. ¿Qué sabemos de nuestro entorno?</strong></td>\n<td style=\"width: 24.971%; height: 32.8px;\">Activación de conocimientos previos mediante lluvia de ideas y recursos visuales.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">Identificar elementos del entorno natural y expresar ideas previas de forma oral y respetuosa.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">CCL, CPSAA, CC</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; height: 32.8px;\"><strong>Actividad 2. Investigamos</strong></td>\n<td style=\"width: 24.971%; height: 32.8px;\">Búsqueda y selección de información sobre flora, fauna y características del entorno local.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">Buscar, seleccionar y organizar información relevante utilizando recursos digitales de forma segura y eficaz.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">CD, CCL, STEM</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; height: 32.8px;\"><strong>Actividad 3. Analizamos problemas ambientales</strong></td>\n<td style=\"width: 24.971%; height: 32.8px;\">Reflexión sobre contaminación, residuos y conservación del entorno.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">Comprender, analizar y explicar el impacto de las acciones humanas en el medio natural.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">STEM, CC, CPSAA</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; height: 32.8px;\"><strong>Actividad 4. Creamos nuestro producto final</strong></td>\n<td style=\"width: 24.971%; height: 32.8px;\">Diseño de una presentación multimedia interactiva en Genially o Canva.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">Elaborar contenidos digitales sencillos para comunicar información de forma clara, creativa y adecuada al contexto.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">CD, CCL, CE</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 24.971%; height: 32.8px;\"><strong>Actividad 5. Compartimos</strong></td>\n<td style=\"width: 24.971%; height: 32.8px;\">Exposición oral del trabajo realizado y reflexión conjunta.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">Expresar ideas con claridad, argumentar propuestas y participar respetando turnos de palabra.</td>\n<td style=\"width: 24.971%; height: 32.8px;\">CCL, CPSAA, CC</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>CCL: Competencia en comunicación lingüística<br />STEM: Competencia matemática, científica y tecnológica<br />CD: Competencia digital<br />CPSAA: Competencia personal, social y de aprender a aprender<br />CC: Competencia ciudadana<br />CE: Competencia emprendedora</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdc-v6jm3pdjq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdc-v6jm3pdjq</odePageId>
+      <odeBlockId>block-1777973311219-qst7qyh2n</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdc-v6jm3pdjq</odePageId>
+          <odeBlockId>block-1777973311219-qst7qyh2n</odeBlockId>
+          <odeIdeviceId>idevice-1777973311217-viur88hnc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué vamos a crear?</strong><br /></p>
+<p>El producto final del proyecto consistirá en la elaboración de una presentación multimedia interactiva utilizando la herramienta Genially.<br /></p>
+<p>Cada equipo diseñará un mural digital en el que recogerá:<br />- Imágenes del entorno natural<br />- Vídeos y registros de observación<br />- Mapas interactivos<br />- Gráficos y datos obtenidos<br />- Propuestas de mejora medioambiental<br /></p>
+<p>Este recurso permitirá comunicar de forma creativa todo lo aprendido durante el proyecto, favoreciendo la investigación, la creatividad y el trabajo colaborativo.<br /></p>
+<p>La elección de Genially responde a su accesibilidad, versatilidad y facilidad de uso, adaptándose a las necesidades del alumnado de entre 9 y 12 años y facilitando la inclusión de estudiantes con diferentes niveles de competencia lingüística y digital.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777973311217-viur88hnc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué vamos a crear?</strong><br /></p>\n<p>El producto final del proyecto consistirá en la elaboración de una presentación multimedia interactiva utilizando la herramienta Genially.<br /></p>\n<p>Cada equipo diseñará un mural digital en el que recogerá:<br />- Imágenes del entorno natural<br />- Vídeos y registros de observación<br />- Mapas interactivos<br />- Gráficos y datos obtenidos<br />- Propuestas de mejora medioambiental<br /></p>\n<p>Este recurso permitirá comunicar de forma creativa todo lo aprendido durante el proyecto, favoreciendo la investigación, la creatividad y el trabajo colaborativo.<br /></p>\n<p>La elección de Genially responde a su accesibilidad, versatilidad y facilidad de uso, adaptándose a las necesidades del alumnado de entre 9 y 12 años y facilitando la inclusión de estudiantes con diferentes niveles de competencia lingüística y digital.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdc-iz84j189g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdc-iz84j189g</odePageId>
+      <odeBlockId>block-1778012398463-s51rronc2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdc-iz84j189g</odePageId>
+          <odeBlockId>block-1778012398463-s51rronc2</odeBlockId>
+          <odeIdeviceId>idevice-1778012398460-ves504lsa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Recursos para investigar y aprender</strong></p>
+<p>Para desarrollar este proyecto utilizaremos diferentes recursos digitales seleccionados previamente mediante un proceso de curación de contenidos.<br /></p>
+<p><strong>Recursos para el alumnado</strong><br /></p>
+<p>En este panel encontraréis vídeos, mapas, artículos, imágenes y materiales de consulta para investigar sobre nuestro entorno natural.</p>
+<p><a href="https://padlet.com/raquelroblesortiz/nuestro-entorno-natural-xx6ngr9kern2faey">https://padlet.com/raquelroblesortiz/nuestro-entorno-natural-xx6ngr9kern2faey</a> <br /><br /><strong>Recursos para el profesorado</strong><br /></p>
+<p>Este espacio recoge herramientas digitales para la planificación, evaluación, creación de contenidos y gestión del aula.</p>
+<p><a href="https://raquel4.symbaloo.com/">https://raquel4.symbaloo.com/</a> </p>
+<p><br />La selección de estos recursos responde a criterios de calidad, accesibilidad, utilidad pedagógica y adecuación al contexto educativo.<br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012398460-ves504lsa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Recursos para investigar y aprender</strong></p>\n<p>Para desarrollar este proyecto utilizaremos diferentes recursos digitales seleccionados previamente mediante un proceso de curación de contenidos.<br /></p>\n<p><strong>Recursos para el alumnado</strong><br /></p>\n<p>En este panel encontraréis vídeos, mapas, artículos, imágenes y materiales de consulta para investigar sobre nuestro entorno natural.</p>\n<p><a href=\"https://padlet.com/raquelroblesortiz/nuestro-entorno-natural-xx6ngr9kern2faey\">https://padlet.com/raquelroblesortiz/nuestro-entorno-natural-xx6ngr9kern2faey</a> <br /><br /><strong>Recursos para el profesorado</strong><br /></p>\n<p>Este espacio recoge herramientas digitales para la planificación, evaluación, creación de contenidos y gestión del aula.</p>\n<p><a href=\"https://raquel4.symbaloo.com/\">https://raquel4.symbaloo.com/</a> </p>\n<p><br />La selección de estos recursos responde a criterios de calidad, accesibilidad, utilidad pedagógica y adecuación al contexto educativo.<br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdd-5ndal6t02</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TEMPORALIZACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMPORALIZACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMPORALIZACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdd-5ndal6t02</odePageId>
+      <odeBlockId>block-1778012496073-5jc09ak8m</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdd-5ndal6t02</odePageId>
+          <odeBlockId>block-1778012496073-5jc09ak8m</odeBlockId>
+          <odeIdeviceId>idevice-1778012496071-uipjvye4z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Línea temporal del proyecto</strong><br /></p>
+<p>El proyecto se desarrolla en cuatro fases:<br />- Exploramos<br />- Investigamos<br />- Diseñamos<br />- Comunicamos<br /></p>
+<p>Consulta nuestra línea temporal interactiva: <a href="https://canva.link/qmbcyi2h0z5lpc7">https://canva.link/qmbcyi2h0z5lpc7</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012496071-uipjvye4z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Línea temporal del proyecto</strong><br /></p>\n<p>El proyecto se desarrolla en cuatro fases:<br />- Exploramos<br />- Investigamos<br />- Diseñamos<br />- Comunicamos<br /></p>\n<p>Consulta nuestra línea temporal interactiva: <a href=\"https://canva.link/qmbcyi2h0z5lpc7\">https://canva.link/qmbcyi2h0z5lpc7</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdd-wna1zwvx3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdd-wna1zwvx3</odePageId>
+      <odeBlockId>block-1778012552641-6cd87d8rr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdd-wna1zwvx3</odePageId>
+          <odeBlockId>block-1778012552641-6cd87d8rr</odeBlockId>
+          <odeIdeviceId>idevice-1778012552638-klr609ypt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Cómo evaluaremos nuestro aprendizaje?</strong><br /></p>
+<p>La evaluación será:<br />- Continua<br />- Formativa<br />- Inclusiva<br />- Competencial<br /></p>
+<p>Se utilizarán dos instrumentos principales:<br /></p>
+<p><strong>1. Rúbrica del producto final</strong><br /></p>
+<p>Se evaluará:<br />- Identificación de espacios naturales de Fuengirola<br />- Análisis del estado de conservación</p>
+<p>- Detección de problemas ambientales<br />- Propuestas de mejora<br />- Calidad del producto digital<br />- Uso responsable de herramientas digitales<br /></p>
+<p><strong>2. Lista de cotejo del proceso</strong><br /></p>
+<p>Se observará:<br /></p>
+<p>- Participación activa<br />- Trabajo cooperativo<br />- Uso de herramientas digitales<br />- Identificación de problemas ambientales<br />- Propuestas de mejora<br />- Entrega puntual<br /></p>
+<p><strong>Triangulación</strong><br /></p>
+<p>La evaluación combinará:</p>
+<p>- Observación docente<br />- Autoevaluación<br />- Coevaluación<br />- Evidencias digitales<br /></p>
+<p>Se utilizarán herramientas como:<br />- Google Forms<br />- Google Sheets<br />- Google Drive<br />- Canva.</p>
+<p><a href="https://docs.google.com/document/d/1Z6jIMj4vh44MeFV-jewXQnpybzWYofotNUHBN1MUyyQ/edit?tab=t.0">https://docs.google.com/document/d/1Z6jIMj4vh44MeFV-jewXQnpybzWYofotNUHBN1MUyyQ/edit?tab=t.0</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012552638-klr609ypt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Cómo evaluaremos nuestro aprendizaje?</strong><br /></p>\n<p>La evaluación será:<br />- Continua<br />- Formativa<br />- Inclusiva<br />- Competencial<br /></p>\n<p>Se utilizarán dos instrumentos principales:<br /></p>\n<p><strong>1. Rúbrica del producto final</strong><br /></p>\n<p>Se evaluará:<br />- Identificación de espacios naturales de Fuengirola<br />- Análisis del estado de conservación</p>\n<p>- Detección de problemas ambientales<br />- Propuestas de mejora<br />- Calidad del producto digital<br />- Uso responsable de herramientas digitales<br /></p>\n<p><strong>2. Lista de cotejo del proceso</strong><br /></p>\n<p>Se observará:<br /></p>\n<p>- Participación activa<br />- Trabajo cooperativo<br />- Uso de herramientas digitales<br />- Identificación de problemas ambientales<br />- Propuestas de mejora<br />- Entrega puntual<br /></p>\n<p><strong>Triangulación</strong><br /></p>\n<p>La evaluación combinará:</p>\n<p>- Observación docente<br />- Autoevaluación<br />- Coevaluación<br />- Evidencias digitales<br /></p>\n<p>Se utilizarán herramientas como:<br />- Google Forms<br />- Google Sheets<br />- Google Drive<br />- Canva.</p>\n<p><a href=\"https://docs.google.com/document/d/1Z6jIMj4vh44MeFV-jewXQnpybzWYofotNUHBN1MUyyQ/edit?tab=t.0\">https://docs.google.com/document/d/1Z6jIMj4vh44MeFV-jewXQnpybzWYofotNUHBN1MUyyQ/edit?tab=t.0</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xdd-arp2qxhu1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xdd-arp2qxhu1</odePageId>
+      <odeBlockId>block-1778012692294-3xi4zumik</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xdd-arp2qxhu1</odePageId>
+          <odeBlockId>block-1778012692294-3xi4zumik</odeBlockId>
+          <odeIdeviceId>idevice-1778012692291-m0vnw2bkf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Información para el profesorado</strong><br /></p>
+<p>Esta guía didáctica recoge:<br />- Contextualización del proyecto<br />- Relación entre actividades y criterios de evaluación<br />- Competencias específicas<br />- Medidas de atención a la diversidad</p>
+<p>- Principios del Diseño Universal para el Aprendizaje (DUA)<br />- Orientaciones metodológicas<br />- Propuestas de ampliación y refuerzo<br /></p>
+<p>Se preverán alternativas no digitales, se comprobará previamente el funcionamiento de los dispositivos y se fomentará la ayuda entre iguales y la autonomía del alumnado.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012692291-m0vnw2bkf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Información para el profesorado</strong><br /></p>\n<p>Esta guía didáctica recoge:<br />- Contextualización del proyecto<br />- Relación entre actividades y criterios de evaluación<br />- Competencias específicas<br />- Medidas de atención a la diversidad</p>\n<p>- Principios del Diseño Universal para el Aprendizaje (DUA)<br />- Orientaciones metodológicas<br />- Propuestas de ampliación y refuerzo<br /></p>\n<p>Se preverán alternativas no digitales, se comprobará previamente el funcionamiento de los dispositivos y se fomentará la ayuda entre iguales y la autonomía del alumnado.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moui5xde-65jlvqhoj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moui5xde-65jlvqhoj</odePageId>
+      <odeBlockId>block-1778012770602-qmt0qc520</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moui5xde-65jlvqhoj</odePageId>
+          <odeBlockId>block-1778012770602-qmt0qc520</odeBlockId>
+          <odeIdeviceId>idevice-1778012770599-nuim9jvgm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Créditos del recurso</strong><br /></p>
+<p>Autora: Raquel Robles Ortiz<br />Centro educativo: CEIP Azahar<br />Título: Descubriendo nuestro entorno natural<br />Etapa: Educación Primaria<br />Curso académico: 2025–2026<br /></p>
+<p><strong>Licencia</strong><br />Este recurso se comparte bajo licencia Creative Commons BY-SA.<br /></p>
+<p><strong>Recursos utilizados</strong><br />Todas las imágenes, vídeos, audios y materiales externos utilizados en este proyecto respetan los derechos de autor e incluyen su correspondiente atribución.<br /></p>
+<p><strong>Enlace al archivo</strong><br /><br /></p>
+<p>file:///C:/Users/adolf/Downloads/html/creditos.html</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012770599-nuim9jvgm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Créditos del recurso</strong><br /></p>\n<p>Autora: Raquel Robles Ortiz<br />Centro educativo: CEIP Azahar<br />Título: Descubriendo nuestro entorno natural<br />Etapa: Educación Primaria<br />Curso académico: 2025–2026<br /></p>\n<p><strong>Licencia</strong><br />Este recurso se comparte bajo licencia Creative Commons BY-SA.<br /></p>\n<p><strong>Recursos utilizados</strong><br />Todas las imágenes, vídeos, audios y materiales externos utilizados en este proyecto respetan los derechos de autor e incluyen su correspondiente atribución.<br /></p>\n<p><strong>Enlace al archivo</strong><br /><br /></p>\n<p>file:///C:/Users/adolf/Downloads/html/creditos.html</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
